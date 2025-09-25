@@ -61,7 +61,7 @@ MedSarthi is a Flutter-based mobile application designed to help users manage an
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/MokshadaSheth/MedSarthi
+git clone https://github.com/Ayush8905/Med-Sarthi.git
 cd med_sarthi
 ````
 
